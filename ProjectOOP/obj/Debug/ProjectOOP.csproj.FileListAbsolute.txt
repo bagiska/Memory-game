@@ -1,0 +1,91 @@
+C:\Users\Кира\OneDrive\Рабочий стол\Учёба\АиСД\Лабораторные\ProjectOOP\bin\Debug\ProjectOOP.exe.config
+C:\Users\Кира\OneDrive\Рабочий стол\Учёба\АиСД\Лабораторные\ProjectOOP\bin\Debug\ProjectOOP.exe
+C:\Users\Кира\OneDrive\Рабочий стол\Учёба\АиСД\Лабораторные\ProjectOOP\bin\Debug\ProjectOOP.pdb
+C:\Users\Кира\OneDrive\Рабочий стол\Учёба\АиСД\Лабораторные\ProjectOOP\obj\Debug\ProjectOOP.csproj.AssemblyReference.cache
+C:\Users\Кира\OneDrive\Рабочий стол\Учёба\АиСД\Лабораторные\ProjectOOP\obj\Debug\ProjectOOP.Form1.resources
+C:\Users\Кира\OneDrive\Рабочий стол\Учёба\АиСД\Лабораторные\ProjectOOP\obj\Debug\ProjectOOP.Properties.Resources.resources
+C:\Users\Кира\OneDrive\Рабочий стол\Учёба\АиСД\Лабораторные\ProjectOOP\obj\Debug\ProjectOOP.csproj.GenerateResource.cache
+C:\Users\Кира\OneDrive\Рабочий стол\Учёба\АиСД\Лабораторные\ProjectOOP\obj\Debug\ProjectOOP.csproj.CoreCompileInputs.cache
+C:\Users\Кира\OneDrive\Рабочий стол\Учёба\АиСД\Лабораторные\ProjectOOP\obj\Debug\ProjectOOP.exe
+C:\Users\Кира\OneDrive\Рабочий стол\Учёба\АиСД\Лабораторные\ProjectOOP\obj\Debug\ProjectOOP.pdb
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\ProjectOOP.exe.config
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\ProjectOOP.exe
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\ProjectOOP.pdb
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\obj\Debug\ProjectOOP.csproj.AssemblyReference.cache
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\obj\Debug\ProjectOOP.exe.config
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\obj\Debug\ProjectOOP.Form1.resources
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\obj\Debug\ProjectOOP.Properties.Resources.resources
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\obj\Debug\ProjectOOP.csproj.GenerateResource.cache
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\obj\Debug\ProjectOOP.csproj.CoreCompileInputs.cache
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\obj\Debug\ProjectOOP.exe
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\obj\Debug\ProjectOOP.pdb
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\ProjectOOP.exe.config
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\ProjectOOP.exe
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\ProjectOOP.pdb
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\obj\Debug\ProjectOOP.csproj.AssemblyReference.cache
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\obj\Debug\ProjectOOP.exe.config
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\obj\Debug\ProjectOOP.Form1.resources
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\obj\Debug\ProjectOOP.Properties.Resources.resources
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\obj\Debug\ProjectOOP.csproj.GenerateResource.cache
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\obj\Debug\ProjectOOP.csproj.CoreCompileInputs.cache
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\obj\Debug\ProjectOOP.exe
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\obj\Debug\ProjectOOP.pdb
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\Images\bee.jpg
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\Images\cow.jpg
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\Images\creeper.jpg
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\Images\diamond.jpg
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\Images\enderman.jpg
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\Images\gold.jpg
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\Images\ground.jpg
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\Images\oven.jpg
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\Images\pig.jpg
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\Images\pumpkin.jpg
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\Images\sheep.jpg
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\Images\skeleton.jpg
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\Images\tnt.jpg
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\Images\tree.jpg
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\Images\wood.jpg
+C:\Users\Кира\OneDrive\Рабочий стол\Программирование\ProjectOOP\bin\Debug\Images\steve.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\Images\bee.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\Images\cow.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\Images\creeper.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\Images\diamond.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\Images\enderman.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\Images\gold.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\Images\ground.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\Images\oven.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\Images\pig.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\Images\pumpkin.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\Images\sheep.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\Images\skeleton.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\Images\steve.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\Images\tnt.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\Images\tree.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\Images\wood.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\ProjectOOP.exe.config
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\ProjectOOP.exe
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\bin\Debug\ProjectOOP.pdb
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\obj\Debug\ProjectOOP.csproj.AssemblyReference.cache
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\obj\Debug\ProjectOOP.exe.config
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\obj\Debug\ProjectOOP.Form1.resources
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\obj\Debug\ProjectOOP.Properties.Resources.resources
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\obj\Debug\ProjectOOP.csproj.GenerateResource.cache
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\obj\Debug\ProjectOOP.csproj.CoreCompileInputs.cache
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\obj\Debug\ProjectOOP.exe
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP (4)\ProjectOOP\obj\Debug\ProjectOOP.pdb
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\Images\bee.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\Images\cow.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\Images\creeper.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\Images\diamond.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\Images\enderman.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\Images\gold.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\Images\ground.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\Images\oven.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\Images\pig.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\Images\pumpkin.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\Images\sheep.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\Images\skeleton.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\Images\steve.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\Images\tnt.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\Images\tree.jpg
+C:\Users\bogom\OneDrive\Рабочий стол\ProjectOOP\ProjectOOP\bin\Debug\Images\wood.jpg
